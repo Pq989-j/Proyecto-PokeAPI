@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+
+/* HEADER */
+
+header {
+    background: blue;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+
+/* INPUT */
+
+#searchInput {
+    width: 300px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+
+/* BOTONES */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* CONTENEDOR */
+
+#pokemonContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+
+/* CARD */
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 150px;
+}
+
+.card h2 {
+    text-transform: capitalize;
+    margin-top: 10px;
+}
+.types-text {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: #555;
+    text-transform: capitalize;
+}
+#toggleTheme {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+}
+header {
+    position: relative;
+}
+body.dark #toggleTheme {
+    background: #2a2a2a;
+    color: white;
+}
+body.dark {
+    background: #121212;
+    color: #f1f1f1;
+}
+
+/* header oscuro */
+body.dark header {
+    background: #1f1f1f;
+}
+
+/* cards oscuras */
+body.dark .card {
+    background: #1e1e1e;
+    color: white;
+}
+
+/* input oscuro */
+body.dark #searchInput {
+    background: #2a2a2a;
+    color: white;
+}
+
+/* botones */
+body.dark .filters button {
+    background: #2a2a2a;
+    color: white;
+}
+
+body.dark .filters button:hover {
+    background: #3a3a3a;
+}
+#loader {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    z-index: 9999;
+}
+
+/* modo oscuro */
+body.dark #loader {
+    background: #121212;
+    color: white;
+}
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px;
+    }
+
+    #searchInput {
+        width: 90%;
+    }
+
+    .filters {
+        gap: 6px;
+    }
+
+    .filters button {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+
+    #pokemonContainer {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        padding: 15px;
+    }
+
+    .card img {
+        width: 120px;
+    }
+}
